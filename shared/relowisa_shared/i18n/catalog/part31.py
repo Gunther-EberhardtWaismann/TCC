@@ -1,0 +1,18 @@
+ROWS = (
+    ("Minimum and maximum: result of the kanban calculation (Calculations page) for the month chosen, or for the current month; an exotic (made to order) or a material outside a calculated loop has no limits and shows Exotic. The chain of materials of each item (OSU1 to OSU4) comes from the bill of materials built from the imported SAP tables, completed with the MD04 (a reservation or dependent requirement shows the part that needs the material), the family from the description.",
+     "Mínimos e máximos: resultado do cálculo de kanban (página Cálculos) para o mês escolhido ou para o mês atual; um exótico (make to order) ou um material fora de um loop calculado não tem limites e aparece como Exótico. A cadeia de materiais de cada item (OSU1 a OSU4) vem da lista técnica (BoM) montada a partir das tabelas SAP importadas, completada com a MD04 (uma reserva ou necessidade dependente mostra a peça que precisa do material) e a família, da descrição.",
+     "Mínimos y máximos: resultado del cálculo de kanban (página Cálculos) para el mes elegido o el mes actual; un exótico (make to order) o un material fuera de un loop calculado no tiene límites y aparece como Exótico. La cadena de materiales de cada ítem (OSU1 a OSU4) sale de la lista de materiales (BoM) construida con las tablas SAP importadas, completada con la MD04 (una reserva o necesidad dependiente muestra la pieza que necesita el material) y la familia, de la descripción.",
+     "Minimum und Maximum: Ergebnis der Kanban-Berechnung (Seite Berechnungen) für den gewählten Monat oder den aktuellen Monat; ein exotisches Material (make to order) oder ein Material außerhalb eines berechneten Loops hat keine Grenzen und erscheint als Exotisch. Die Materialkette jedes Artikels (OSU1 bis OSU4) stammt aus der Stückliste (BoM), die aus den importierten SAP-Tabellen aufgebaut wird, ergänzt durch die MD04 (eine Reservierung oder ein abhängiger Bedarf zeigt das Teil, das das Material braucht), die Familie aus der Beschreibung."),
+    ("The bill of materials is not loaded yet. The chain of materials (OSU1 to OSU4) comes from the bill of materials: load the SAP tables on",
+     "A lista técnica ainda não foi carregada. A cadeia de materiais (OSU1 a OSU4) vem da lista técnica: carregue as tabelas SAP em",
+     "La lista de materiales todavía no se cargó. La cadena de materiales (OSU1 a OSU4) sale de la lista de materiales: cargue las tablas SAP en",
+     "Die Stückliste ist noch nicht geladen. Die Materialkette (OSU1 bis OSU4) kommt aus der Stückliste: laden Sie die SAP-Tabellen unter"),
+    ("Chain of materials from the bill of materials of the imported SAP tables.",
+     "Cadeia de materiais pela lista técnica das tabelas SAP importadas.",
+     "Cadena de materiales por la lista de materiales de las tablas SAP importadas.",
+     "Materialkette aus der Stückliste der importierten SAP-Tabellen."),
+    ("Load MAPL, PLKO, PLAS, PLMZ and STPO before rebuilding the BoM.",
+     "Carregue MAPL, PLKO, PLAS, PLMZ e STPO antes de reconstruir a BoM.",
+     "Cargue MAPL, PLKO, PLAS, PLMZ y STPO antes de reconstruir la BoM.",
+     "Laden Sie MAPL, PLKO, PLAS, PLMZ und STPO, bevor Sie die Stückliste neu aufbauen."),
+)

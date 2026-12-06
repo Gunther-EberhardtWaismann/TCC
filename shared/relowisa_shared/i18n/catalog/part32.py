@@ -1,0 +1,18 @@
+ROWS = (
+    ("Quantity produced", "Quantidade produzida", "Cantidad producida", "Gefertigte Menge"),
+    ("Missing", "Falta", "Falta", "Fehlt"),
+    ("Enter a quantity of 0 or more.", "Informe uma quantidade de 0 ou mais.", "Indique una cantidad de 0 o más.",
+     "Geben Sie eine Menge von 0 oder mehr ein."),
+    ("{a} lines completely produced (crossed out below, not in the totals).",
+     "{a} linhas totalmente produzidas (riscadas abaixo, fora dos totais).",
+     "{a} líneas producidas por completo (tachadas abajo, fuera de los totales).",
+     "{a} Zeilen vollständig gefertigt (unten durchgestrichen, nicht in den Summen)."),
+    ("{a} lines partly produced: only what is still missing counts in the totals.",
+     "{a} linhas produzidas em parte: só o que ainda falta conta nos totais.",
+     "{a} líneas producidas en parte: solo lo que aún falta cuenta en los totales.",
+     "{a} Zeilen teilweise gefertigt: nur die noch fehlende Menge zählt in den Summen."),
+    ("BoM down (with routing)", "BoM descendente (com roteiro)", "BoM descendente (con hoja de ruta)",
+     "Stückliste abwärts (mit Arbeitsplan)"),
+    ("BoM down (materials with routing)", "BoM descendente (materiais com roteiro)",
+     "BoM descendente (materiales con hoja de ruta)", "Stückliste abwärts (Materialien mit Arbeitsplan)"),
+)
