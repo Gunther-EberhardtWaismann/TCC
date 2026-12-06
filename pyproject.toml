@@ -1,0 +1,26 @@
+[tool.ruff]
+target-version = "py311"
+line-length = 130
+extend-exclude = ["node_modules", "coverage"]
+src = ["shared", "services/gateway", "services/identity", "services/activity", "services/assistant",
+       "services/portal", "services/production", "services/planning", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B006", "B008", "S105", "S106", "S307", "S506", "ERA"]
+ignore = ["E731", "E741"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["relowisa_shared", "gateway_service", "identity_service", "activity_service",
+                     "assistant_service", "portal_service", "production_service", "planning_service", "support",
+                     "tools"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S105", "S106", "E402"]
+"shared/relowisa_shared/i18n/catalog/*" = ["E501"]
+"shared/relowisa_shared/security/imports_catalog.py" = ["E501"]
+"services/assistant/assistant_service/content/*" = ["E501"]
+"services/planning/planning_service/domain/import_template_specs.py" = ["E501"]
+"tools/*/__main__.py" = ["E402"]
+
+[tool.bandit]
+exclude_dirs = ["tests", "node_modules", "coverage"]

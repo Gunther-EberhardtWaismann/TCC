@@ -1,0 +1,13 @@
+{
+  "name": "relowisa-frontend-tests",
+  "private": true,
+  "description": "Unit tests of the scripts in shared/relowisa_shared/web/static/js (jsdom + node:test) with coverage for SonarQube (coverage/js/lcov.info). Only for development: the services do not need Node.",
+  "scripts": {
+    "test": "node --test \"tests/js/*.test.js\"",
+    "coverage": "c8 --reporter=lcov --reporter=text-summary --report-dir=coverage/js --include=shared/relowisa_shared/web/static/js/** --all --check-coverage --lines 25 node --test \"tests/js/*.test.js\""
+  },
+  "devDependencies": {
+    "c8": "10.1.3",
+    "jsdom": "26.1.0"
+  }
+}
