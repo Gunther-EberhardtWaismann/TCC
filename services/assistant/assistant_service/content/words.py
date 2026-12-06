@@ -1,0 +1,2 @@
+GENERIC = frozenset({"ajuda", "ayuda", "help", "hilfe", "aqui", "aca", "here", "hier", "pagina", "pag", "page", "seite", "tela", "estou", "esta"})
+STOP = frozenset({"como", "para", "que", "uma", "uns", "por", "com", "dos", "das", "del", "los", "las", "una", "the", "and", "how", "can", "you", "what", "wie", "kann", "ich", "ein", "eine", "der", "die", "das", "und", "mit", "para", "fazer", "hacer", "make", "machen", "posso", "puedo", "quero", "quiero", "want", "moechte", "onde", "donde", "where"})
