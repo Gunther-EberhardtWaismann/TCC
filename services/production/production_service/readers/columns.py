@@ -1,0 +1,28 @@
+import re
+import unicodedata
+
+import pandas as pd
+
+
+def norm(name):
+    plain = unicodedata.normalize("NFKD", str(name)).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]", "", plain.lower())
+
+
+def numbers(series):
+    return pd.to_numeric(series.astype(str).str.replace(",", ".", regex=False), errors="coerce")
+
+
+def texts(series):
+    return series.where(series.notna(), "").astype(str).str.strip().replace({"nan": "", "<NA>": "", "None": ""})
+
+
+def days(series):
+    values = pd.to_datetime(series, errors="coerce", dayfirst=False)
+    if values.isna().mean() > 0.5:
+        values = pd.to_datetime(series, errors="coerce", dayfirst=True)
+    return values.dt.strftime("%Y-%m-%d")
+
+
+def column_index(frame):
+    return {norm(c): c for c in frame.columns}
