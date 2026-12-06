@@ -1,0 +1,95 @@
+ROWS = (
+    ("Notice", "Aviso", "Aviso", "Hinweis"),
+    ("Confirm", "Confirmar", "Confirmar", "Bestätigen"),
+    ("Cancel the box", "Cancelar a caixa", "Cancelar la caja", "Kiste stornieren"),
+    ("Keep the box", "Manter a caixa", "Mantener la caja", "Kiste behalten"),
+    ("Undo the receipt", "Desfazer o recebimento", "Deshacer la recepción", "Empfang zurücknehmen"),
+    ("Type more to narrow the list.", "Digite mais para filtrar a lista.", "Escriba más para acotar la lista.",
+     "Weiter tippen, um die Liste einzugrenzen."),
+    ("Tick at least one material, or choose all materials of the filter.",
+     "Marque pelo menos um material ou escolha todos os materiais do filtro.",
+     "Marque al menos un material o elija todos los materiales del filtro.",
+     "Kreuzen Sie mindestens ein Material an oder wählen Sie alle Materialien des Filters."),
+    ("Remove", "Remover", "Quitar", "Entfernen"),
+    ("No shift", "Sem turno", "Sin turno", "Ohne Schicht"),
+    ("Good pieces by shift, with the total at the top of each bar; the narrow bar is the non-conforming pieces.",
+     "Peças boas por turno, com o total na ponta de cada barra; a barra estreita são as peças não conformes.",
+     "Piezas buenas por turno, con el total en la punta de cada barra; la barra estrecha son las piezas no conformes.",
+     "Gutteile je Schicht, mit der Summe an der Spitze jedes Balkens; der schmale Balken zeigt die nicht konformen Teile."),
+    ("OEE by machine", "OEE por máquina", "OEE por máquina", "OEE je Maschine"),
+    ("OEE goal", "OEE meta", "OEE objetivo", "OEE-Ziel"),
+    ("OEE goal: the base OEE of the machine on Machines. The total weighs the goals by the piece target of each machine.",
+     "OEE meta: o OEE base da máquina no cadastro de Máquinas. O total pondera as metas pela meta de peças de cada "
+     "máquina.",
+     "OEE objetivo: el OEE base de la máquina en Máquinas. El total pondera los objetivos por el objetivo de piezas de "
+     "cada máquina.",
+     "OEE-Ziel: die Basis-OEE der Maschine unter Maschinen. Die Summe gewichtet die Ziele nach dem Stückziel jeder "
+     "Maschine."),
+    ("{a} points above the goal", "{a} pontos acima da meta", "{a} puntos por encima del objetivo",
+     "{a} Punkte über dem Ziel"),
+    ("{a} points below the goal", "{a} pontos abaixo da meta", "{a} puntos por debajo del objetivo",
+     "{a} Punkte unter dem Ziel"),
+    ("The virtual boxes are not released for the MRP controller {a}.",
+     "As caixas virtuais não estão liberadas para o controlador MRP {a}.",
+     "Las cajas virtuales no están habilitadas para el controlador MRP {a}.",
+     "Die virtuellen Kisten sind für den MRP-Disponenten {a} nicht freigegeben."),
+    ("Virtual boxes by MRP controller", "Caixas virtuais por controlador MRP", "Cajas virtuales por controlador MRP",
+     "Virtuelle Kisten je MRP-Disponent"),
+    ("Type column by MRP controller", "Coluna Tipo por controlador MRP", "Columna Tipo por controlador MRP",
+     "Spalte Typ je MRP-Disponent"),
+    ("Tick the MRP controllers that use the Virtual boxes and Box receiving tabs of the Schedule. For the other "
+     "controllers the tabs are hidden and no box is created, cancelled or received.",
+     "Marque os controladores MRP que usam as abas Caixas virtuais e Recebimento de caixas da Programação. Para os "
+     "outros controladores as abas ficam ocultas e nenhuma caixa é criada, cancelada ou recebida.",
+     "Marque los controladores MRP que usan las pestañas Cajas virtuales y Recepción de cajas de la Programación. Para "
+     "los demás controladores las pestañas se ocultan y no se crea, cancela ni recibe ninguna caja.",
+     "Kreuzen Sie die MRP-Disponenten an, die die Reiter Virtuelle Kisten und Kistenempfang des Fertigungsplans nutzen. "
+     "Für die anderen Disponenten sind die Reiter ausgeblendet, und es wird keine Kiste angelegt, storniert oder "
+     "empfangen."),
+    ("Tick the MRP controllers that show the Type column (assembly or export) on the Schedule. For the other "
+     "controllers the column is hidden on the screen, in the print and in the CSV.",
+     "Marque os controladores MRP que mostram a coluna Tipo (montagem ou exportação) na Programação. Para os outros "
+     "controladores a coluna fica oculta na tela, na impressão e no CSV.",
+     "Marque los controladores MRP que muestran la columna Tipo (montaje o exportación) en la Programación. Para los "
+     "demás controladores la columna se oculta en la pantalla, en la impresión y en el CSV.",
+     "Kreuzen Sie die MRP-Disponenten an, die im Fertigungsplan die Spalte Typ (Montage oder Export) sehen. Für die "
+     "anderen Disponenten ist die Spalte auf dem Bildschirm, im Druck und in der CSV ausgeblendet."),
+    ("Administration error", "Erro na administração", "Error en la administración", "Fehler in der Administration"),
+    ("Open the schedule", "Abrir a programação", "Abrir la programación", "Fertigungsplan öffnen"),
+    ("Not saved yet: every MRP controller is released, as before. After saving, only the ticked controllers are.",
+     "Ainda não salvo: todos os controladores MRP estão liberados, como antes. Depois de salvar, só os marcados ficam "
+     "liberados.",
+     "Aún no guardado: todos los controladores MRP están habilitados, como antes. Después de guardar, solo los marcados "
+     "lo están.",
+     "Noch nicht gespeichert: Alle MRP-Disponenten sind wie bisher freigegeben. Nach dem Speichern nur die "
+     "angekreuzten."),
+    ("MRP controllers", "Controladores MRP", "Controladores MRP", "MRP-Disponenten"),
+    ("Released:", "Liberados:", "Habilitados:", "Freigegeben:"),
+    ("without demand now", "sem demanda agora", "sin demanda ahora", "derzeit ohne Bedarf"),
+    ("No MRP controller with assembly or export demand yet. Type the controllers below.",
+     "Ainda não há controlador MRP com demanda de montagem ou exportação. Digite os controladores abaixo.",
+     "Aún no hay controlador MRP con demanda de montaje o exportación. Escriba los controladores abajo.",
+     "Noch kein MRP-Disponent mit Montage- oder Exportbedarf. Geben Sie die Disponenten unten ein."),
+    ("Other MRP controllers (optional)", "Outros controladores MRP (opcional)", "Otros controladores MRP (opcional)",
+     "Weitere MRP-Disponenten (optional)"),
+    ("Separate them with commas. They are released together with the ticked ones.",
+     "Separe com vírgulas. Eles são liberados junto com os marcados.",
+     "Sepárelos con comas. Se habilitan junto con los marcados.",
+     "Mit Kommas trennen. Sie werden zusammen mit den angekreuzten freigegeben."),
+    ("Ask an administrator to tick this MRP controller on the Boxes by MRP tab of the Administration page.",
+     "Peça a um administrador para marcar este controlador MRP na aba Caixas por MRP da página Administração.",
+     "Pida a un administrador que marque este controlador MRP en la pestaña Cajas por MRP de la página Administración.",
+     "Bitten Sie einen Administrator, diesen MRP-Disponenten im Reiter Kisten je MRP der Seite Administration "
+     "anzukreuzen."),
+    ("Release MRP controllers", "Liberar controladores MRP", "Habilitar controladores MRP", "MRP-Disponenten freigeben"),
+    ("Boxes by MRP", "Caixas por MRP", "Cajas por MRP", "Kisten je MRP"),
+    ("Type column by MRP", "Coluna Tipo por MRP", "Columna Tipo por MRP", "Spalte Typ je MRP"),
+    ("Total 1st shift", "Total 1º turno", "Total 1.er turno", "Summe 1. Schicht"),
+    ("Total 2nd shift", "Total 2º turno", "Total 2.º turno", "Summe 2. Schicht"),
+    ("Total 3rd shift", "Total 3º turno", "Total 3.er turno", "Summe 3. Schicht"),
+    ("Tick all", "Marcar todos", "Marcar todos", "Alle ankreuzen"),
+    ("Tomorrow", "Amanhã", "Mañana", "Morgen"),
+    ("e.g. L09", "ex.: L09", "p. ej. L09", "z. B. L09"),
+    ("in {a} d", "em {a} d", "en {a} d", "in {a} T."),
+    ("{a} d overdue", "{a} d de atraso", "{a} d de retraso", "{a} T. überfällig"),
+)
