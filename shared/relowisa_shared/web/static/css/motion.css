@@ -1,0 +1,55 @@
+:root { --ease-out: cubic-bezier(.2, .8, .2, 1); --ease-spring: cubic-bezier(.34, 1.56, .64, 1); }
+
+@view-transition { navigation: auto; }
+::view-transition-old(root) { animation: m-out .16s ease both; }
+::view-transition-new(root) { animation: m-in .24s ease both; }
+@keyframes m-out { to { opacity: 0; } }
+@keyframes m-in { from { opacity: 0; } }
+
+body, .topbar, .sidenav, .card, .kpi, .page-header, main { transition: background-color .28s ease, border-color .28s ease, color .28s ease; }
+
+@keyframes m-rise { from { opacity: 0; transform: translateY(10px); } }
+@keyframes m-fade { from { opacity: 0; } }
+@keyframes m-pop { from { opacity: 0; transform: scale(.96) translateY(6px); } }
+@keyframes m-slide-up { from { opacity: 0; transform: translateY(18px); } }
+@keyframes m-grow-x { from { transform: scaleX(0); } }
+@keyframes m-grow-y { from { transform: scaleY(0); } }
+@keyframes m-toast { from { opacity: 0; transform: translateY(14px) scale(.97); } }
+@keyframes m-load { 0% { transform: translateX(-100%); } 100% { transform: translateX(400%); } }
+@keyframes m-ripple { to { transform: scale(2.6); opacity: 0; } }
+@keyframes m-pulse { 0% { box-shadow: 0 0 0 0 var(--pulse, color-mix(in srgb, var(--primary) 55%, transparent)); } 100% { box-shadow: 0 0 0 .9rem transparent; } }
+
+@media (prefers-reduced-motion: no-preference) {
+    main > .page-header { animation: m-rise .42s var(--ease-out) backwards; }
+  main > .kpis > .kpi { animation: m-rise .5s var(--ease-out) backwards; animation-delay: calc(var(--k, 0) * 55ms + 90ms); }
+  main > .card, main > form.card, main > .strip, main > details { animation: m-fade .45s ease backwards .12s; }
+  table tbody tr { animation: m-fade .35s ease backwards; animation-delay: calc(min(var(--r, 0), 16) * 24ms + 120ms); }
+  .date-grid tbody tr { animation: none; }                main.m-inplace > .page-header, main.m-inplace > form.card, main.m-inplace > .strip { animation: none; }
+
+    .btn { transition: background-color .15s, border-color .15s, color .15s, transform .12s var(--ease-out), box-shadow .15s; }
+  .btn:active:not([disabled]) { transform: translateY(1px) scale(.97); }
+  .btn.emphasized:hover:not([disabled]) { box-shadow: 0 4px 12px color-mix(in srgb, var(--primary) 32%, transparent); }
+  .btn { position: relative; overflow: hidden; }
+  .m-ripple { position: absolute; width: 1rem; height: 1rem; margin: -.5rem 0 0 -.5rem; border-radius: 50%; background: currentColor; opacity: .22; pointer-events: none; animation: m-ripple .55s ease-out forwards; }
+  .nav-item { transition: background-color .15s, color .15s; }
+  .kpi { transition: transform .18s var(--ease-out), box-shadow .18s, background-color .28s, border-color .28s; }
+  .kpi:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+  .card, .kpi { will-change: auto; }
+
+    dialog[open] { animation: m-pop .22s var(--ease-out) backwards; }
+  dialog[open]::backdrop { animation: m-fade .22s ease backwards; }
+  .toast { animation: m-toast .32s var(--ease-spring) backwards; }
+  .as-panel, .xs-panel:not([hidden]), .date-pop:not([hidden]) { animation: m-pop .18s var(--ease-out) backwards; }
+
+    #m-progress { position: fixed; left: 0; right: 0; top: 0; height: 3px; z-index: 120; overflow: hidden; pointer-events: none; opacity: 0; transition: opacity .15s; }
+  #m-progress.on { opacity: 1; }
+  #m-progress::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 25%; background: linear-gradient(90deg, transparent, var(--primary), transparent); animation: m-load 1s ease-in-out infinite; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
+@media print { * { animation: none !important; transition: none !important; } #m-progress { display: none; } }
+
+main > *:has(.xs-open), main > *:has(.xs-panel:not([hidden])), main > *:has(.date-pop:not([hidden])) { position: relative; z-index: 40; }
